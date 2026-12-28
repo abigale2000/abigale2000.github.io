@@ -1,0 +1,30 @@
+[
+  {
+    "id": "illustrator",
+    "name": "Illustrator",
+    "note": "向量插畫、版面與大圖輸出稿",
+    "icon": "illustrator",
+    "official": ""
+  },
+  {
+    "id": "photoshop",
+    "name": "Photoshop",
+    "note": "修圖、去背與影像合成",
+    "icon": "photoshop",
+    "official": ""
+  },
+  {
+    "id": "freepik",
+    "name": "Freepik",
+    "note": "素材蒐集與 AI 生圖",
+    "icon": "freepik",
+    "official": ""
+  },
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "note": "文案發想與企劃整理",
+    "icon": "chatgpt",
+    "official": ""
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "name": "你的名字",
+  "nameEn": "Your Name",
+  "role": "視覺設計師",
+  "headline": "從手機限動到活動背板，\n把訊息設計成剛好的尺寸。",
+  "status": "目前可接案，也在尋找正職機會",
+  "photo": "images/profile/photo.jpg",
+  "bio": "這裡放自我介紹。第一段可以寫擅長的設計類型，以及喜歡解決什麼樣的問題。\n第二段可以寫平常怎麼和客戶或團隊合作，還有現在想找什麼樣的案子或職缺。",
+  "experience": [
+    {
+      "period": "2024 – 現在",
+      "title": "職稱",
+      "org": "公司名稱",
+      "text": "用一句話寫負責的內容與成果。"
+    },
+    {
+      "period": "2022 – 2024",
+      "title": "職稱",
+      "org": "公司名稱",
+      "text": "用一句話寫負責的內容與成果。"
+    },
+    {
+      "period": "2018 – 2022",
+      "title": "科系名稱",
+      "org": "學校名稱",
+      "text": "可以寫畢業專題、獎項或社團經驗。"
+    }
+  ],
+  "contactTitle": "有案子或職缺想聊聊嗎？",
+  "contactText": "來信可以附上用途、尺寸和希望完成的時間，方便估價與安排。",
+  "email": "hello@example.com",
+  "links": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/"
+    },
+    {
+      "name": "Behance",
+      "url": "https://www.behance.net/"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/"
+    }
+  ]
+}

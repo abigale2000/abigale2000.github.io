@@ -1,0 +1,64 @@
+{
+  "services": [
+    {
+      "title": "網站與電商視覺",
+      "titleEn": "Web & E-commerce",
+      "category": "web",
+      "text": "依照平台規格製作各種尺寸，讓活動檔期的畫面保持一致。",
+      "items": [
+        "官網 Banner",
+        "電商平台 Banner",
+        "產品銷售頁"
+      ]
+    },
+    {
+      "title": "社群圖文設計",
+      "titleEn": "Social Media",
+      "category": "social",
+      "text": "從單張貼文到整季的系列圖文，協助整理重點與版型。",
+      "items": [
+        "社群貼文",
+        "限時動態圖文"
+      ]
+    },
+    {
+      "title": "大圖輸出設計",
+      "titleEn": "Large Format",
+      "category": "large",
+      "text": "考量觀看距離與現場環境，並提供可直接輸出的完稿檔案。",
+      "items": [
+        "活動招牌",
+        "舞台背板"
+      ]
+    },
+    {
+      "title": "印刷與邀請函設計",
+      "titleEn": "Print & Invitations",
+      "category": "print",
+      "text": "包含版面編排、紙材建議與印刷完稿，也可以延伸成電子版。",
+      "items": [
+        "活動型錄",
+        "實體邀請函",
+        "電子邀請函"
+      ]
+    }
+  ],
+  "process": [
+    {
+      "title": "討論需求",
+      "text": "確認用途、尺寸、預算與希望完成的時間。"
+    },
+    {
+      "title": "報價與排程",
+      "text": "提供報價、修改次數與各階段日期。"
+    },
+    {
+      "title": "設計與修改",
+      "text": "先確認方向，再完成細節與調整。"
+    },
+    {
+      "title": "交付檔案",
+      "text": "依照網路或印刷用途，提供對應格式。"
+    }
+  ]
+}

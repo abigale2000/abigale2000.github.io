@@ -1,0 +1,355 @@
+[
+  {
+    "title": "紅棗桂圓茶銷售頁",
+    "titleEn": "Red Date & Longan Tea Page",
+    "category": "web",
+    "type": "產品銷售頁",
+    "cover": "images/works/red-date-tea-page/cover.jpg",
+    "images": [],
+    "summary": "用一兩句話介紹這件作品：為誰做的、放在哪裡、要達成什麼目的。",
+    "details": [
+      {
+        "title": "設計目標",
+        "text": "寫下客戶遇到的問題，或這件作品需要做到的事。"
+      },
+      {
+        "title": "設計想法",
+        "text": "寫下你怎麼安排版面、顏色和資訊順序，以及為什麼這樣做。"
+      }
+    ],
+    "tools": [
+      "photoshop",
+      "illustrator",
+      "chatgpt"
+    ],
+    "size": "1080 × 3400 px",
+    "year": "2026",
+    "client": "範例客戶",
+    "role": "版面設計、視覺設計",
+    "featured": true,
+    "draft": false,
+    "id": "red-date-tea-page"
+  },
+  {
+    "title": "汽車隔熱紙官網主視覺",
+    "titleEn": "Car Window Film Banner",
+    "category": "web",
+    "type": "官網 Banner",
+    "cover": "images/works/car-film-banner/cover.jpg",
+    "images": [
+      {
+        "src": "images/works/car-film-banner/2.jpg",
+        "caption": "手機版 Banner"
+      }
+    ],
+    "summary": "用一兩句話介紹這件作品：為誰做的、放在哪裡、要達成什麼目的。",
+    "details": [
+      {
+        "title": "設計目標",
+        "text": "寫下客戶遇到的問題，或這件作品需要做到的事。"
+      },
+      {
+        "title": "設計想法",
+        "text": "寫下你怎麼安排版面、顏色和資訊順序，以及為什麼這樣做。"
+      }
+    ],
+    "tools": [
+      "illustrator",
+      "freepik"
+    ],
+    "size": "1920 × 600 px",
+    "year": "2026",
+    "client": "範例客戶",
+    "role": "主視覺設計、插畫",
+    "featured": true,
+    "draft": false,
+    "id": "car-film-banner"
+  },
+  {
+    "title": "養生食材知識貼文",
+    "titleEn": "Wellness Ingredients Posts",
+    "category": "social",
+    "type": "社群貼文",
+    "cover": "images/works/wellness-ingredients-post/cover.jpg",
+    "images": [
+      {
+        "src": "images/works/wellness-ingredients-post/2.jpg",
+        "caption": "第 2 張"
+      },
+      {
+        "src": "images/works/wellness-ingredients-post/3.jpg",
+        "caption": "第 3 張"
+      }
+    ],
+    "summary": "用一兩句話介紹這件作品：為誰做的、放在哪裡、要達成什麼目的。",
+    "details": [
+      {
+        "title": "設計想法",
+        "text": "寫下你怎麼安排版面、顏色和資訊順序，以及為什麼這樣做。"
+      }
+    ],
+    "tools": [
+      "illustrator",
+      "chatgpt"
+    ],
+    "size": "1080 × 1080 px",
+    "year": "2026",
+    "client": "範例客戶",
+    "role": "圖文企劃、視覺設計",
+    "featured": true,
+    "draft": false,
+    "id": "wellness-ingredients-post"
+  },
+  {
+    "title": "汽車隔熱紙展售會舞台背板",
+    "titleEn": "Car Film Exhibition Backdrop",
+    "category": "large",
+    "type": "活動背板",
+    "cover": "images/works/car-film-backdrop/cover.jpg",
+    "images": [],
+    "summary": "用一兩句話介紹這件作品：為誰做的、放在哪裡、要達成什麼目的。",
+    "details": [
+      {
+        "title": "設計目標",
+        "text": "寫下客戶遇到的問題，或這件作品需要做到的事。"
+      },
+      {
+        "title": "輸出製作",
+        "text": "大圖輸出可以寫材質、解析度、出血和現場安裝的考量。"
+      }
+    ],
+    "tools": [
+      "illustrator"
+    ],
+    "size": "600 × 300 cm",
+    "year": "2025",
+    "client": "範例客戶",
+    "role": "主視覺設計、輸出完稿",
+    "featured": true,
+    "draft": false,
+    "id": "car-film-backdrop"
+  },
+  {
+    "title": "夏日隔熱限時動態",
+    "titleEn": "Summer Heat Stories",
+    "category": "social",
+    "type": "限動圖文",
+    "cover": "images/works/summer-heat-story/cover.jpg",
+    "images": [
+      {
+        "src": "images/works/summer-heat-story/2.jpg",
+        "caption": "隔熱紙挑選重點"
+      }
+    ],
+    "summary": "用一兩句話介紹這件作品：為誰做的、放在哪裡、要達成什麼目的。",
+    "details": [
+      {
+        "title": "設計想法",
+        "text": "寫下你怎麼安排版面、顏色和資訊順序，以及為什麼這樣做。"
+      }
+    ],
+    "tools": [
+      "illustrator",
+      "photoshop"
+    ],
+    "size": "1080 × 1920 px",
+    "year": "2025",
+    "client": "範例客戶",
+    "role": "視覺設計",
+    "featured": true,
+    "draft": false,
+    "id": "summer-heat-story"
+  },
+  {
+    "title": "養生飲新品試飲會邀請函",
+    "titleEn": "New Drink Tasting Invitation",
+    "category": "print",
+    "type": "實體邀請函",
+    "cover": "images/works/tasting-invitation/cover.jpg",
+    "images": [
+      {
+        "src": "images/works/tasting-invitation/2.jpg",
+        "caption": "背面"
+      }
+    ],
+    "summary": "用一兩句話介紹這件作品：為誰做的、放在哪裡、要達成什麼目的。",
+    "details": [
+      {
+        "title": "印刷製作",
+        "text": "印刷品可以寫紙材、磅數、印刷方式和特殊加工。"
+      }
+    ],
+    "tools": [
+      "illustrator",
+      "freepik"
+    ],
+    "size": "12 × 17 cm",
+    "year": "2025",
+    "client": "範例客戶",
+    "role": "平面設計、印刷完稿",
+    "featured": true,
+    "draft": false,
+    "id": "tasting-invitation"
+  },
+  {
+    "title": "冬季養生飲電商 Banner",
+    "titleEn": "Winter Wellness Drinks Banner",
+    "category": "web",
+    "type": "電商平台 Banner",
+    "cover": "images/works/winter-drinks-banner/cover.jpg",
+    "images": [],
+    "summary": "用一兩句話介紹這件作品：為誰做的、放在哪裡、要達成什麼目的。",
+    "details": [
+      {
+        "title": "設計想法",
+        "text": "寫下你怎麼安排版面、顏色和資訊順序，以及為什麼這樣做。"
+      }
+    ],
+    "tools": [
+      "photoshop",
+      "freepik",
+      "chatgpt"
+    ],
+    "size": "1200 × 480 px",
+    "year": "2025",
+    "client": "範例客戶",
+    "role": "視覺設計",
+    "featured": false,
+    "draft": false,
+    "id": "winter-drinks-banner"
+  },
+  {
+    "title": "建築隔熱紙產品型錄",
+    "titleEn": "Architectural Film Catalogue",
+    "category": "print",
+    "type": "活動型錄",
+    "cover": "images/works/architectural-film-catalogue/cover.jpg",
+    "images": [
+      {
+        "src": "images/works/architectural-film-catalogue/2.jpg",
+        "caption": "封面"
+      }
+    ],
+    "summary": "用一兩句話介紹這件作品：為誰做的、放在哪裡、要達成什麼目的。",
+    "details": [
+      {
+        "title": "設計想法",
+        "text": "寫下你怎麼安排版面、顏色和資訊順序，以及為什麼這樣做。"
+      }
+    ],
+    "tools": [
+      "illustrator",
+      "photoshop"
+    ],
+    "size": "42 × 29.7 cm",
+    "year": "2025",
+    "client": "範例客戶",
+    "role": "型錄編排、封面設計",
+    "featured": false,
+    "draft": false,
+    "id": "architectural-film-catalogue"
+  },
+  {
+    "title": "養生飲品市集招牌",
+    "titleEn": "Wellness Drinks Booth Sign",
+    "category": "large",
+    "type": "活動招牌",
+    "cover": "images/works/wellness-booth-sign/cover.jpg",
+    "images": [],
+    "summary": "用一兩句話介紹這件作品：為誰做的、放在哪裡、要達成什麼目的。",
+    "details": [
+      {
+        "title": "輸出製作",
+        "text": "大圖輸出可以寫材質、解析度、出血和現場安裝的考量。"
+      }
+    ],
+    "tools": [
+      "illustrator"
+    ],
+    "size": "600 × 120 cm",
+    "year": "2025",
+    "client": "範例客戶",
+    "role": "視覺設計、輸出完稿",
+    "featured": false,
+    "draft": false,
+    "id": "wellness-booth-sign"
+  },
+  {
+    "title": "居家隔熱紙社群貼文",
+    "titleEn": "Home Window Film Post",
+    "category": "social",
+    "type": "社群貼文",
+    "cover": "images/works/home-film-post/cover.jpg",
+    "images": [],
+    "summary": "用一兩句話介紹這件作品：為誰做的、放在哪裡、要達成什麼目的。",
+    "details": [
+      {
+        "title": "設計想法",
+        "text": "寫下你怎麼安排版面、顏色和資訊順序，以及為什麼這樣做。"
+      }
+    ],
+    "tools": [
+      "illustrator",
+      "chatgpt"
+    ],
+    "size": "1080 × 1350 px",
+    "year": "2025",
+    "client": "範例客戶",
+    "role": "插畫、視覺設計",
+    "featured": false,
+    "draft": false,
+    "id": "home-film-post"
+  },
+  {
+    "title": "建築隔熱紙展場招牌",
+    "titleEn": "Architectural Film Booth Sign",
+    "category": "large",
+    "type": "活動招牌",
+    "cover": "images/works/architectural-film-sign/cover.jpg",
+    "images": [],
+    "summary": "用一兩句話介紹這件作品：為誰做的、放在哪裡、要達成什麼目的。",
+    "details": [
+      {
+        "title": "輸出製作",
+        "text": "大圖輸出可以寫材質、解析度、出血和現場安裝的考量。"
+      }
+    ],
+    "tools": [
+      "illustrator",
+      "freepik"
+    ],
+    "size": "240 × 120 cm",
+    "year": "2025",
+    "client": "範例客戶",
+    "role": "視覺設計、輸出完稿",
+    "featured": false,
+    "draft": false,
+    "id": "architectural-film-sign"
+  },
+  {
+    "title": "汽車隔熱紙發表會電子邀請函",
+    "titleEn": "Car Film Launch E-Invitation",
+    "category": "print",
+    "type": "電子邀請函",
+    "cover": "images/works/car-film-launch-invitation/cover.jpg",
+    "images": [],
+    "summary": "用一兩句話介紹這件作品：為誰做的、放在哪裡、要達成什麼目的。",
+    "details": [
+      {
+        "title": "設計想法",
+        "text": "寫下你怎麼安排版面、顏色和資訊順序，以及為什麼這樣做。"
+      }
+    ],
+    "tools": [
+      "illustrator",
+      "chatgpt"
+    ],
+    "size": "1080 × 1350 px",
+    "year": "2025",
+    "client": "範例客戶",
+    "role": "視覺設計",
+    "featured": false,
+    "draft": false,
+    "id": "car-film-launch-invitation"
+  }
+]

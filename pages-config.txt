@@ -1,0 +1,360 @@
+# Pages CMS 後台設定檔：決定後台有哪些表單和欄位。
+# 平常更新內容不需要改這個檔案。
+
+media:
+  - name: works
+    label: 作品圖片
+    icon: Image01
+    input: images/works
+    output: images/works
+    extensions: [jpg, jpeg, png, webp, gif]
+    rename: random
+    maxsize: 3MB
+  - name: profile
+    label: 個人照片
+    icon: Image01
+    input: images/profile
+    output: images/profile
+    extensions: [jpg, jpeg, png, webp]
+    rename: random
+    maxsize: 3MB
+  - name: icons
+    label: 官方工具圖示
+    icon: Image01
+    input: images/tools/official
+    output: images/tools/official
+    extensions: [svg, png, webp]
+    rename: safe
+    maxsize: 500KB
+
+content:
+  - name: works
+    label: 作品
+    type: file
+    path: content/works.json
+    operations: { create: false, delete: false }
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{index}. {fields.title}"
+    fields:
+      - name: title
+        label: 作品名稱
+        type: string
+        required: true
+      - name: titleEn
+        label: 英文名稱
+        type: string
+        description: 顯示在作品名稱下方，也會變成作品頁的網址。
+      - name: category
+        label: 分類
+        type: reference
+        required: true
+        description: 決定作品出現在哪個篩選按鈕底下。
+        options:
+          collection: categories
+          value: "{fields.id}"
+          label: "{fields.title}"
+          search: title
+      - name: type
+        label: 作品形式
+        type: string
+        description: 例如：官網 Banner、社群貼文、活動背板。
+      - name: cover
+        label: 封面圖
+        type: image
+        required: true
+        description: 會出現在首頁和作品頁最上方。建議用 JPG，長邊 2000 px 以內。
+        options:
+          media: works
+      - name: images
+        label: 其他圖片
+        type: object
+        description: 顯示在作品頁下方，可以不放。
+        list:
+          collapsible:
+            collapsed: false
+            summary: "{index}. {fields.caption}"
+        fields:
+          - name: src
+            label: 圖片
+            type: image
+            required: true
+            options:
+              media: works
+          - name: caption
+            label: 圖片說明
+            type: string
+      - name: summary
+        label: 簡短介紹
+        type: text
+        description: 一到兩句話：為誰做的、放在哪裡、要達成什麼目的。
+      - name: details
+        label: 詳細說明
+        type: object
+        list:
+          collapsible:
+            collapsed: false
+            summary: "{fields.title}"
+        fields:
+          - name: title
+            label: 小標題
+            type: string
+            description: 例如：設計目標、設計想法、印刷製作。
+          - name: text
+            label: 內容
+            type: text
+      - name: tools
+        label: 使用工具
+        type: reference
+        options:
+          collection: tools
+          multiple: true
+          value: "{fields.id}"
+          label: "{fields.name}"
+          search: name
+      - name: size
+        label: 尺寸
+        type: string
+        description: 格式像 1920 × 600 px 或 600 × 300 cm，網站會依此畫出尺寸標線。
+      - name: year
+        label: 年份
+        type: string
+      - name: client
+        label: 客戶
+        type: string
+        description: 不方便公開就留空。
+      - name: role
+        label: 負責項目
+        type: string
+        description: 例如：主視覺設計、輸出完稿。
+      - name: featured
+        label: 放在首頁最上方
+        type: boolean
+        default: false
+        description: 建議選 5 到 6 件，寬的和高的混搭最好看。
+      - name: draft
+        label: 先不要顯示在網站上
+        type: boolean
+        default: false
+      - name: id
+        label: 網址代號（可以留空）
+        type: string
+        description: 留空會用英文名稱自動產生。只能用英文小寫、數字和 -。
+        pattern:
+          regex: "^[a-z0-9]+(-[a-z0-9]+)*$"
+          message: 只能用英文小寫、數字和 -，例如 coffee-post
+
+  - name: profile
+    label: 關於與聯絡
+    type: file
+    path: content/profile.json
+    operations: { create: false, delete: false }
+    fields:
+      - name: name
+        label: 姓名
+        type: string
+        required: true
+      - name: nameEn
+        label: 英文姓名
+        type: string
+      - name: role
+        label: 職稱
+        type: string
+      - name: headline
+        label: 首頁大標
+        type: text
+        description: 換行的地方，網站上也會換行。
+      - name: status
+        label: 目前狀態
+        type: string
+        description: 例如：目前可接案，也在尋找正職機會。不想顯示就留空。
+      - name: photo
+        label: 個人照片
+        type: image
+        description: 建議直式 4:5。
+        options:
+          media: profile
+      - name: bio
+        label: 自我介紹
+        type: text
+        description: 換行就是新的一段。
+      - name: experience
+        label: 學經歷
+        type: object
+        description: 新的放上面。
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.period} {fields.title}"
+        fields:
+          - name: period
+            label: 期間
+            type: string
+          - name: title
+            label: 職稱或科系
+            type: string
+          - name: org
+            label: 公司或學校
+            type: string
+          - name: text
+            label: 說明
+            type: text
+      - name: contactTitle
+        label: 聯絡區標題
+        type: string
+      - name: contactText
+        label: 聯絡區說明
+        type: text
+      - name: email
+        label: Email
+        type: string
+        required: true
+      - name: links
+        label: 社群連結
+        type: object
+        list:
+          collapsible:
+            collapsed: false
+            summary: "{fields.name}"
+        fields:
+          - name: name
+            label: 名稱
+            type: string
+            required: true
+          - name: url
+            label: 網址
+            type: string
+            description: 從瀏覽器複製完整網址，開頭要有 https://
+            pattern:
+              regex: "^https?://\\S+$"
+              message: 請貼上完整網址，開頭要有 https://
+
+  - name: services
+    label: 服務項目
+    type: file
+    path: content/services.json
+    operations: { create: false, delete: false }
+    fields:
+      - name: services
+        label: 服務項目
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.title}"
+        fields:
+          - name: title
+            label: 服務名稱
+            type: string
+            required: true
+          - name: titleEn
+            label: 英文名稱
+            type: string
+          - name: category
+            label: 相關作品分類
+            type: reference
+            description: 選了之後，會出現「看相關作品」連結。
+            options:
+              collection: categories
+              value: "{fields.id}"
+              label: "{fields.title}"
+              search: title
+          - name: text
+            label: 說明
+            type: text
+          - name: items
+            label: 包含項目
+            type: string
+            list: true
+      - name: process
+        label: 合作流程
+        type: object
+        description: 建議 4 個步驟。全部刪除就不會顯示這一區。
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{index}. {fields.title}"
+        fields:
+          - name: title
+            label: 步驟名稱
+            type: string
+            required: true
+          - name: text
+            label: 說明
+            type: text
+
+  - name: settings
+    label: 分類與工具
+    type: group
+    items:
+      - name: categories
+        label: 作品分類
+        type: file
+        path: content/categories.json
+        operations: { create: false, delete: false }
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.title}"
+        fields:
+          - name: title
+            label: 分類名稱
+            type: string
+            required: true
+          - name: titleEn
+            label: 英文名稱
+            type: string
+          - name: id
+            label: 分類代號
+            type: string
+            required: true
+            description: 每個分類都要不同。已經有作品使用的分類，不要改代號，否則那些作品要重新選分類。
+            pattern:
+              regex: "^[a-z0-9]+(-[a-z0-9]+)*$"
+              message: 只能用英文小寫、數字和 -，例如 poster
+      - name: tools
+        label: 使用工具
+        type: file
+        path: content/tools.json
+        operations: { create: false, delete: false }
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.name}"
+        fields:
+          - name: name
+            label: 工具名稱
+            type: string
+            required: true
+          - name: note
+            label: 用途
+            type: string
+          - name: icon
+            label: 示意圖示
+            type: select
+            options:
+              values:
+                - { value: illustrator, label: 向量繪圖 }
+                - { value: photoshop, label: 影像編輯 }
+                - { value: freepik, label: 素材庫 }
+                - { value: chatgpt, label: 對話 }
+                - { value: ai-image, label: AI 生圖 }
+                - { value: layout, label: 排版 }
+                - { value: drawing, label: 手繪 }
+                - { value: video, label: 影片 }
+                - { value: default, label: 其他 }
+          - name: official
+            label: 官方圖示（可以留空）
+            type: image
+            description: 上傳後會取代示意圖示。請先確認品牌的使用規範，Adobe 不開放一般人使用產品圖示。
+            options:
+              media: icons
+          - name: id
+            label: 工具代號
+            type: string
+            required: true
+            description: 每個工具都要不同。已經有作品使用的工具，不要改代號。
+            pattern:
+              regex: "^[a-z0-9]+(-[a-z0-9]+)*$"
+              message: 只能用英文小寫、數字和 -，例如 canva

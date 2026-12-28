@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- 瀏覽器分頁、Google 搜尋與 LINE / Facebook 分享時顯示的文字，請改成自己的 -->
+<title>你的名字｜視覺設計作品集</title>
+<meta name="description" content="你的名字的視覺設計作品集，包含網站與電商、社群媒體、大圖輸出、印刷與邀請函設計。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="你的名字｜視覺設計作品集">
+<meta property="og:description" content="網站與電商、社群媒體、大圖輸出、印刷與邀請函設計。">
+<!-- 部署後，把下面的網址改成網站的完整網址，分享時才會出現預覽圖 -->
+<meta property="og:image" content="https://你的帳號.github.io/images/share.jpg">
+
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#works">跳到作品</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html" data-brand></a>
+    <nav aria-label="主選單">
+      <a href="#works">作品</a>
+      <a href="#services">服務</a>
+      <a href="#about">關於</a>
+      <a href="#contact">聯絡</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-text">
+      <h1 id="headline"></h1>
+      <p id="intro"></p>
+    </div>
+    <div class="shelf-scroll">
+      <ul class="shelf" id="shelf" aria-label="精選作品"></ul>
+    </div>
+    <p class="wordmark" id="wordmark" aria-hidden="true"></p>
+  </section>
+
+  <section class="section wrap" id="works" aria-labelledby="works-title">
+    <div class="works-bar">
+      <h2 id="works-title">作品 <span lang="en">Works</span></h2>
+      <div class="filters" id="filters" role="group" aria-label="依分類篩選作品"></div>
+    </div>
+    <p class="sr-only" id="filter-status" role="status"></p>
+    <ul class="grid" id="grid"></ul>
+    <button type="button" class="more" id="more" hidden></button>
+  </section>
+
+  <section class="section wrap" id="services" aria-labelledby="services-title">
+    <h2 id="services-title">服務項目 <span lang="en">Services</span></h2>
+    <div class="services" id="service-list"></div>
+    <ol class="process" id="process" aria-label="合作流程"></ol>
+  </section>
+
+  <section class="section wrap" id="about" aria-labelledby="about-title">
+    <h2 id="about-title">關於 <span lang="en">About</span></h2>
+    <div class="about">
+      <img id="photo" alt="" width="960" height="1200">
+      <div class="about-body">
+        <div class="bio" id="bio"></div>
+        <h3>使用工具 <span lang="en">Tools</span></h3>
+        <ul class="tool-list" id="tool-list"></ul>
+      </div>
+      <div class="about-exp">
+        <h3>學經歷 <span lang="en">Experience</span></h3>
+        <ul class="exp" id="experience"></ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <h2 id="contact-title"></h2>
+    <p id="contact-text"></p>
+    <div class="mail">
+      <a id="mail"></a>
+      <button type="button" id="copy-mail">複製 Email</button>
+    </div>
+    <ul class="links" id="links"></ul>
+    <p class="copyright" id="copyright"></p>
+  </div>
+</footer>
+
+<noscript><p class="notice">這個網站需要開啟 JavaScript 才能顯示作品。</p></noscript>
+<script src="js/common.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
